@@ -4,6 +4,8 @@ Offer window: December 28, 2026 to January 6, 2027.
 
 We created this analysis from the [detailed sailing list](latdblx-2026-12-28-sailing-list.md). The original workbook did not include this breakdown. Counts use one row per sailing and follow the source Trade and Sub-trade labels.
 
+Note that Panama Canal sailings in the below table are partial transits - i.e., roundtrip sailings. The full transits are in "Transition Cruise" which are one-way sailings.
+
 **977 sailings across 15 trades and 33 trade and sub-trade groups.**
 
 **Caribbean:** 414 sailings, with 130 Eastern, 62 Southern, and 222 Western Caribbean sailings. The source also lists 4 sailings under Transition Cruise with a Caribbean sub-trade.
