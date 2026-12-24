@@ -1,4 +1,4 @@
-# LATITUDE (Double Up) Sailing List
+# LATITUDE (One extra point) Sailing List
 
 The December 1–31, 2026 offer earns one extra Latitudes Rewards point per night on the eligible sailings below.
 
