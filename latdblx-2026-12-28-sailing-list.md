@@ -2,7 +2,7 @@
 
 LATDBLX 12.28.26 - 1.6.27
 
-[View the applicable sailings summary](latdblx-2026-12-28.md).
+[Applicable sailings summary](latdblx-2026-12-28.md) · [Breakdown by trade and sub-trade](latdblx-2026-12-28-by-trade.md)
 
 ## Sailings by ship
 
@@ -33,7 +33,7 @@ LATDBLX 12.28.26 - 1.6.27
 
 ## Pride of America
 
-| Ship | Sail date | SDQ | Trade | Sub-trade | Embark | Disembark | Season CD |
+| Ship | Sail date | Sailing days | Trade | Sub-trade | Embark | Disembark | Season CD |
 | --- | --- | ---: | --- | --- | --- | --- | --- |
 | AME | 2027-02-13 | 7 | Hawaii | Hawaii | HNL | HNL | Winter 2026-2027 |
 | AME | 2027-02-20 | 7 | Hawaii | Hawaii | HNL | HNL | Winter 2026-2027 |
@@ -100,7 +100,7 @@ LATDBLX 12.28.26 - 1.6.27
 
 ## Norwegian Aqua
 
-| Ship | Sail date | SDQ | Trade | Sub-trade | Embark | Disembark | Season CD |
+| Ship | Sail date | Sailing days | Trade | Sub-trade | Embark | Disembark | Season CD |
 | --- | --- | ---: | --- | --- | --- | --- | --- |
 | AQU | 2027-03-07 | 7 | Caribbean | Eastern Caribbean | MIA | MIA | Winter 2026-2027 |
 | AQU | 2027-04-18 | 6 | Caribbean | Eastern Caribbean | MIA | MIA | Winter 2026-2027 |
@@ -146,7 +146,7 @@ LATDBLX 12.28.26 - 1.6.27
 
 ## Norwegian Aura
 
-| Ship | Sail date | SDQ | Trade | Sub-trade | Embark | Disembark | Season CD |
+| Ship | Sail date | Sailing days | Trade | Sub-trade | Embark | Disembark | Season CD |
 | --- | --- | ---: | --- | --- | --- | --- | --- |
 | AUR | 2028-10-28 | 7 | Caribbean | Western Caribbean | MIA | MIA | Winter 2028-2029 |
 | AUR | 2028-11-04 | 7 | Caribbean | Eastern Caribbean | MIA | MIA | Winter 2028-2029 |
@@ -177,7 +177,7 @@ LATDBLX 12.28.26 - 1.6.27
 
 ## Norwegian Bella
 
-| Ship | Sail date | SDQ | Trade | Sub-trade | Embark | Disembark | Season CD |
+| Ship | Sail date | Sailing days | Trade | Sub-trade | Embark | Disembark | Season CD |
 | --- | --- | ---: | --- | --- | --- | --- | --- |
 | BEL | 2028-10-29 | 11 | Transition Cruise | Transatlantic | BCN | MIA | Winter 2028-2029 |
 | BEL | 2028-11-12 | 7 | Caribbean | Eastern Caribbean | MIA | MIA | Winter 2028-2029 |
@@ -205,7 +205,7 @@ LATDBLX 12.28.26 - 1.6.27
 
 ## Norwegian Bliss
 
-| Ship | Sail date | SDQ | Trade | Sub-trade | Embark | Disembark | Season CD |
+| Ship | Sail date | Sailing days | Trade | Sub-trade | Embark | Disembark | Season CD |
 | --- | --- | ---: | --- | --- | --- | --- | --- |
 | BLS | 2027-06-19 | 7 | Alaska | Alaska | SEA | SEA | Summer 2027 |
 | BLS | 2027-06-26 | 7 | Alaska | Alaska | SEA | SEA | Summer 2027 |
@@ -232,7 +232,7 @@ LATDBLX 12.28.26 - 1.6.27
 
 ## Norwegian Breakaway
 
-| Ship | Sail date | SDQ | Trade | Sub-trade | Embark | Disembark | Season CD |
+| Ship | Sail date | Sailing days | Trade | Sub-trade | Embark | Disembark | Season CD |
 | --- | --- | ---: | --- | --- | --- | --- | --- |
 | BWY | 2027-01-31 | 7 | Caribbean | Western Caribbean | MSY | MSY | Winter 2026-2027 |
 | BWY | 2027-02-28 | 7 | Caribbean | Western Caribbean | MSY | MSY | Winter 2026-2027 |
@@ -275,7 +275,7 @@ LATDBLX 12.28.26 - 1.6.27
 
 ## Norwegian Dawn
 
-| Ship | Sail date | SDQ | Trade | Sub-trade | Embark | Disembark | Season CD |
+| Ship | Sail date | Sailing days | Trade | Sub-trade | Embark | Disembark | Season CD |
 | --- | --- | ---: | --- | --- | --- | --- | --- |
 | DWN | 2027-01-07 | 4 | Bahamas | Bahamas | JAX | JAX | Winter 2026-2027 |
 | DWN | 2027-01-11 | 4 | Bahamas | Bahamas | JAX | JAX | Winter 2026-2027 |
@@ -339,7 +339,7 @@ LATDBLX 12.28.26 - 1.6.27
 
 ## Norwegian Encore
 
-| Ship | Sail date | SDQ | Trade | Sub-trade | Embark | Disembark | Season CD |
+| Ship | Sail date | Sailing days | Trade | Sub-trade | Embark | Disembark | Season CD |
 | --- | --- | ---: | --- | --- | --- | --- | --- |
 | ENC | 2027-04-18 | 6 | Transition Cruise | West Coast NA | LAX | VAN | Winter 2026-2027 |
 | ENC | 2027-06-27 | 7 | Alaska | Alaska | SEA | SEA | Summer 2027 |
@@ -386,7 +386,7 @@ LATDBLX 12.28.26 - 1.6.27
 
 ## Norwegian Epic
 
-| Ship | Sail date | SDQ | Trade | Sub-trade | Embark | Disembark | Season CD |
+| Ship | Sail date | Sailing days | Trade | Sub-trade | Embark | Disembark | Season CD |
 | --- | --- | ---: | --- | --- | --- | --- | --- |
 | EPC | 2027-04-18 | 14 | Transition Cruise | Transatlantic | PCV | BCN | Winter 2026-2027 |
 | EPC | 2027-05-02 | 7 | Europe | Western Mediterranean | BCN | CIV | Summer 2027 |
@@ -459,7 +459,7 @@ LATDBLX 12.28.26 - 1.6.27
 
 ## Norwegian Escape
 
-| Ship | Sail date | SDQ | Trade | Sub-trade | Embark | Disembark | Season CD |
+| Ship | Sail date | Sailing days | Trade | Sub-trade | Embark | Disembark | Season CD |
 | --- | --- | ---: | --- | --- | --- | --- | --- |
 | ESC | 2027-04-23 | 5 | Caribbean | Western Caribbean | PCV | PCV | Summer 2027 |
 | ESC | 2027-05-07 | 5 | Caribbean | Western Caribbean | PCV | PCV | Summer 2027 |
@@ -540,7 +540,7 @@ LATDBLX 12.28.26 - 1.6.27
 
 ## Norwegian Gem
 
-| Ship | Sail date | SDQ | Trade | Sub-trade | Embark | Disembark | Season CD |
+| Ship | Sail date | Sailing days | Trade | Sub-trade | Embark | Disembark | Season CD |
 | --- | --- | ---: | --- | --- | --- | --- | --- |
 | GEM | 2027-03-08 | 4 | Bahamas | Bahamas | TPA | TPA | Winter 2026-2027 |
 | GEM | 2027-03-12 | 8 | Caribbean | Western Caribbean | TPA | TPA | Winter 2026-2027 |
@@ -584,7 +584,7 @@ LATDBLX 12.28.26 - 1.6.27
 
 ## Norwegian Getaway
 
-| Ship | Sail date | SDQ | Trade | Sub-trade | Embark | Disembark | Season CD |
+| Ship | Sail date | Sailing days | Trade | Sub-trade | Embark | Disembark | Season CD |
 | --- | --- | ---: | --- | --- | --- | --- | --- |
 | GWY | 2027-01-15 | 5 | Caribbean | Western Caribbean | PCV | PCV | Winter 2026-2027 |
 | GWY | 2027-01-20 | 5 | Caribbean | Eastern Caribbean | PCV | PCV | Winter 2026-2027 |
@@ -662,7 +662,7 @@ LATDBLX 12.28.26 - 1.6.27
 
 ## Norwegian Jade
 
-| Ship | Sail date | SDQ | Trade | Sub-trade | Embark | Disembark | Season CD |
+| Ship | Sail date | Sailing days | Trade | Sub-trade | Embark | Disembark | Season CD |
 | --- | --- | ---: | --- | --- | --- | --- | --- |
 | JAD | 2027-03-05 | 9 | Asia | Japan | TOK | INC | Winter 2026-2027 |
 | JAD | 2027-04-24 | 16 | Transition Cruise | Transpacific | YOK | VAN | Winter 2026-2027 |
@@ -725,7 +725,7 @@ LATDBLX 12.28.26 - 1.6.27
 
 ## Norwegian Joy
 
-| Ship | Sail date | SDQ | Trade | Sub-trade | Embark | Disembark | Season CD |
+| Ship | Sail date | Sailing days | Trade | Sub-trade | Embark | Disembark | Season CD |
 | --- | --- | ---: | --- | --- | --- | --- | --- |
 | JOY | 2027-01-11 | 4 | Bahamas | Bahamas | MIA | MIA | Winter 2026-2027 |
 | JOY | 2027-01-18 | 4 | Bahamas | Bahamas | MIA | MIA | Winter 2026-2027 |
@@ -781,7 +781,7 @@ LATDBLX 12.28.26 - 1.6.27
 
 ## Norwegian Jewel
 
-| Ship | Sail date | SDQ | Trade | Sub-trade | Embark | Disembark | Season CD |
+| Ship | Sail date | Sailing days | Trade | Sub-trade | Embark | Disembark | Season CD |
 | --- | --- | ---: | --- | --- | --- | --- | --- |
 | JWL | 2027-01-18 | 4 | Caribbean | Western Caribbean | MIA | MIA | Winter 2026-2027 |
 | JWL | 2027-03-19 | 10 | Caribbean | Southern Caribbean | MIA | MIA | Winter 2026-2027 |
@@ -817,7 +817,7 @@ LATDBLX 12.28.26 - 1.6.27
 
 ## Norwegian Luna
 
-| Ship | Sail date | SDQ | Trade | Sub-trade | Embark | Disembark | Season CD |
+| Ship | Sail date | Sailing days | Trade | Sub-trade | Embark | Disembark | Season CD |
 | --- | --- | ---: | --- | --- | --- | --- | --- |
 | LUN | 2027-03-06 | 7 | Caribbean | Western Caribbean | MIA | MIA | Winter 2026-2027 |
 | LUN | 2027-03-13 | 7 | Caribbean | Western Caribbean | MIA | MIA | Winter 2026-2027 |
@@ -865,7 +865,7 @@ LATDBLX 12.28.26 - 1.6.27
 
 ## Norwegian Prima
 
-| Ship | Sail date | SDQ | Trade | Sub-trade | Embark | Disembark | Season CD |
+| Ship | Sail date | Sailing days | Trade | Sub-trade | Embark | Disembark | Season CD |
 | --- | --- | ---: | --- | --- | --- | --- | --- |
 | PRI | 2027-01-17 | 7 | Caribbean | Southern Caribbean | SJU | SJU | Winter 2026-2027 |
 | PRI | 2027-01-31 | 7 | Caribbean | Southern Caribbean | SJU | SJU | Winter 2026-2027 |
@@ -924,7 +924,7 @@ LATDBLX 12.28.26 - 1.6.27
 
 ## Norwegian Pearl
 
-| Ship | Sail date | SDQ | Trade | Sub-trade | Embark | Disembark | Season CD |
+| Ship | Sail date | Sailing days | Trade | Sub-trade | Embark | Disembark | Season CD |
 | --- | --- | ---: | --- | --- | --- | --- | --- |
 | PRL | 2027-03-12 | 8 | Bahamas | Bahamas | PHL | PHL | Winter 2026-2027 |
 | PRL | 2027-04-08 | 7 | Bermuda | Bermuda & Atlantic Coast | PHL | PHL | Summer 2027 |
@@ -981,7 +981,7 @@ LATDBLX 12.28.26 - 1.6.27
 
 ## Norwegian Spirit
 
-| Ship | Sail date | SDQ | Trade | Sub-trade | Embark | Disembark | Season CD |
+| Ship | Sail date | Sailing days | Trade | Sub-trade | Embark | Disembark | Season CD |
 | --- | --- | ---: | --- | --- | --- | --- | --- |
 | SPR | 2027-01-25 | 11 | Australia | Australia / New Zealand | SYD | AKL | Winter 2026-2027 |
 | SPR | 2027-02-05 | 11 | Australia | Australia / New Zealand | AKL | SYD | Winter 2026-2027 |
@@ -1017,7 +1017,7 @@ LATDBLX 12.28.26 - 1.6.27
 
 ## Norwegian Star
 
-| Ship | Sail date | SDQ | Trade | Sub-trade | Embark | Disembark | Season CD |
+| Ship | Sail date | Sailing days | Trade | Sub-trade | Embark | Disembark | Season CD |
 | --- | --- | ---: | --- | --- | --- | --- | --- |
 | STA | 2027-03-01 | 15 | Transition Cruise | Transatlantic | MIA | BCN | Winter 2026-2027 |
 | STA | 2027-05-16 | 7 | Europe | North Sea | CPH | SOU | Summer 2027 |
@@ -1044,7 +1044,7 @@ LATDBLX 12.28.26 - 1.6.27
 
 ## Norwegian Sun
 
-| Ship | Sail date | SDQ | Trade | Sub-trade | Embark | Disembark | Season CD |
+| Ship | Sail date | Sailing days | Trade | Sub-trade | Embark | Disembark | Season CD |
 | --- | --- | ---: | --- | --- | --- | --- | --- |
 | SUN | 2027-05-23 | 7 | Europe | Central Mediterranean | RAV | CIV | Summer 2027 |
 | SUN | 2027-05-30 | 7 | Europe | Central Mediterranean | CIV | RAV | Summer 2027 |
@@ -1061,7 +1061,7 @@ LATDBLX 12.28.26 - 1.6.27
 
 ## Norwegian Viva
 
-| Ship | Sail date | SDQ | Trade | Sub-trade | Embark | Disembark | Season CD |
+| Ship | Sail date | Sailing days | Trade | Sub-trade | Embark | Disembark | Season CD |
 | --- | --- | ---: | --- | --- | --- | --- | --- |
 | VIV | 2027-01-23 | 7 | Caribbean | Western Caribbean | GAL | GAL | Winter 2026-2027 |
 | VIV | 2027-02-06 | 7 | Caribbean | Western Caribbean | GAL | GAL | Winter 2026-2027 |
