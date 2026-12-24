@@ -5,6 +5,7 @@ This repository contains publicly shared Norwegian Cruise Line promotional mater
 ## Promotions
 
 - **LATDBLX (December 28, 2026 to January 6, 2027)** · Two extra Latitude points per night. [Offer summary](latdblx-2026-12-28.md) · [Detailed sailing list](latdblx-2026-12-28-sailing-list.md)
+- **LATITUDE (Double Up) (December 1–31, 2026)** · One extra Latitudes Rewards point per night. [Detailed sailing list](latitude-2026-12-01-sailing-list.md)
 
 ## Maintainer and disclosure
 
