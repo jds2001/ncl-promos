@@ -1,4 +1,4 @@
-# LATITUDE (Double Up) Applicable Sailings
+# January LATITUDE Applicable Sailings
 
 The January 1–31, 2027 offer earns one extra Latitudes Rewards point per night on the eligible sailings below.
 

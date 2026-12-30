@@ -1,4 +1,4 @@
-# LATITUDE Sailing List
+# January LATITUDE Sailing List
 
 The January 1–31, 2027 offer earns one extra Latitudes Rewards point per night on the eligible sailings below.
 
